@@ -4,7 +4,7 @@ From-scratch implementation of Hierarchical Navigable Small World (HNSW), the al
 
 ## Why This Matters
 
-Most AI engineers use vector databases as black boxes. This implementation demonstrates understanding of the algorithm's internals: multi-layer hierarchical navigation, ef_construction/ef_search tradeoffs, and why recall degrades gracefully as you shrink the search budget.
+Most AI engineers use vector databases as black boxes. This implementation provides enhanced observability into algorithm's internals: multi-layer hierarchical navigation, ef_construction/ef_search tradeoffs, and why recall degrades gracefully as you shrink the search budget.
 
 ## Algorithm Highlights
 
@@ -37,7 +37,7 @@ On 1000 normalized 128-dim vectors (cosine distance):
 
 The small dataset means brute-force is still faster. HNSW shines at 1M+ vectors. This honest comparison signals understanding—you pick HNSW when the dataset justifies it.
 
-## What This Demonstrates
+## Additional Features
 
 - **Algorithm Implementation**: Layer hierarchy, greedy search, connection pruning
 - **Benchmarking Discipline**: Recall accuracy, latency comparison, honest tradeoff analysis
