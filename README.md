@@ -35,7 +35,7 @@ On 1000 normalized 128-dim vectors (cosine distance):
 - **HNSW Latency**: 2.8ms per query
 - **Brute-Force Latency**: 0.69ms per query
 
-The small dataset means brute-force is still faster. HNSW shines at 1M+ vectors. This honest comparison signals understanding—you pick HNSW when the dataset justifies it.
+The small dataset means brute-force is still faster. HNSW shines at 1M+ vectors. This means—you pick HNSW when the dataset justifies it.
 
 ## Additional Features
 
